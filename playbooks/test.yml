@@ -1,0 +1,16 @@
+---
+- name: Test
+  hosts: proxmox
+  tasks:
+    - name: Gather facts
+      community.proxmox.proxmox_facts:
+        url: "https://node1.local:8006/api2/json"
+        user: "{{ proxmox_api_user }}"
+        token_id: "{{ proxmox_token_id }}"
+        token_secret: "{{ proxmox_token_secret }}"
+        validate_certs: true
+      register: proxmox_facts
+
+    - name: Display Proxmox facts
+      debug:
+        var: proxmox_facts
