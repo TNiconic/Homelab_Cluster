@@ -1,0 +1,390 @@
+{
+    "plays": [
+        {
+            "__play_name": "Proxmox API smoke test",
+            "name": "Proxmox API smoke test",
+            "pattern": "localhost",
+            "play": "Proxmox API smoke test",
+            "play_pattern": "localhost",
+            "play_uuid": "a29441f2-522d-96f8-5a6e-000000000004",
+            "playbook": "/root/codescratch/Homelab_Cluster/playbooks/node_validate.yml",
+            "playbook_uuid": "55780361-80c9-46aa-961d-0a0d6a31a2cf",
+            "tasks": [
+                {
+                    "__changed": false,
+                    "__duration": "0s",
+                    "__host": "localhost",
+                    "__number": 0,
+                    "__result": "Ok",
+                    "__task": "List Nodes",
+                    "__task_action": "community.proxmox.proxmox_node_info",
+                    "duration": 0.236153,
+                    "end": "2025-08-20T02:47:16.589352+00:00",
+                    "event_loop": null,
+                    "host": "localhost",
+                    "play": "Proxmox API smoke test",
+                    "play_pattern": "localhost",
+                    "play_uuid": "a29441f2-522d-96f8-5a6e-000000000004",
+                    "playbook": "/root/codescratch/Homelab_Cluster/playbooks/node_validate.yml",
+                    "playbook_uuid": "55780361-80c9-46aa-961d-0a0d6a31a2cf",
+                    "remote_addr": "127.0.0.1",
+                    "res": {
+                        "_ansible_no_log": false,
+                        "changed": false,
+                        "invocation": {
+                            "module_args": {
+                                "api_host": "node1.local",
+                                "api_password": null,
+                                "api_port": null,
+                                "api_token_id": "ansible",
+                                "api_token_secret": "VALUE_SPECIFIED_IN_NO_LOG_PARAMETER",
+                                "api_user": "root@pam",
+                                "validate_certs": false
+                            }
+                        },
+                        "proxmox_nodes": [
+                            {
+                                "cpu": 0.00278413660830291,
+                                "disk": 1993342976,
+                                "id": "node/node1",
+                                "level": "",
+                                "maxcpu": 16,
+                                "maxdisk": 965535989760,
+                                "maxmem": 29189029888,
+                                "mem": 4182425600,
+                                "node": "node1",
+                                "ssl_fingerprint": "57:CF:F5:8D:17:0C:33:45:00:43:99:9F:2B:4F:41:25:73:A1:B2:64:B9:3E:91:3D:50:2E:CB:85:82:CE:B8:8F",
+                                "status": "online",
+                                "type": "node",
+                                "uptime": 809845
+                            },
+                            {
+                                "cpu": 0.00233548564363237,
+                                "disk": 2267021312,
+                                "id": "node/node2",
+                                "level": "",
+                                "maxcpu": 16,
+                                "maxdisk": 965536514048,
+                                "maxmem": 29195284480,
+                                "mem": 3766841344,
+                                "node": "node2",
+                                "ssl_fingerprint": "36:C0:14:0B:F4:F5:A7:51:B1:D1:39:C5:FF:FB:B9:21:AE:C2:A5:D0:2F:98:CD:FB:AB:55:31:F5:C3:09:20:6D",
+                                "status": "online",
+                                "type": "node",
+                                "uptime": 809782
+                            },
+                            {
+                                "cpu": 0.00206086418904994,
+                                "disk": 2272919552,
+                                "id": "node/node3",
+                                "level": "",
+                                "maxcpu": 16,
+                                "maxdisk": 965534679040,
+                                "maxmem": 29195239424,
+                                "mem": 3764453376,
+                                "node": "node3",
+                                "ssl_fingerprint": "0D:22:1B:86:AB:CA:0F:21:69:B4:7B:1B:1D:1E:AF:45:5C:3F:E3:47:3B:71:2F:C7:62:4F:07:EB:58:AB:68:D1",
+                                "status": "online",
+                                "type": "node",
+                                "uptime": 810219
+                            }
+                        ]
+                    },
+                    "resolved_action": "community.proxmox.proxmox_node_info",
+                    "start": "2025-08-20T02:47:16.353199+00:00",
+                    "task": "List Nodes",
+                    "task_action": "community.proxmox.proxmox_node_info",
+                    "task_args": "",
+                    "task_path": "/root/codescratch/Homelab_Cluster/playbooks/node_validate.yml:6",
+                    "task_uuid": "a29441f2-522d-96f8-5a6e-000000000006",
+                    "uuid": "c778e174-eab9-4a9d-aa15-f1fde3a50a27"
+                },
+                {
+                    "__changed": false,
+                    "__duration": "0s",
+                    "__host": "localhost",
+                    "__number": 1,
+                    "__result": "Ok",
+                    "__task": "Print output",
+                    "__task_action": "debug",
+                    "duration": 0.009793,
+                    "end": "2025-08-20T02:47:16.602507+00:00",
+                    "event_loop": null,
+                    "host": "localhost",
+                    "play": "Proxmox API smoke test",
+                    "play_pattern": "localhost",
+                    "play_uuid": "a29441f2-522d-96f8-5a6e-000000000004",
+                    "playbook": "/root/codescratch/Homelab_Cluster/playbooks/node_validate.yml",
+                    "playbook_uuid": "55780361-80c9-46aa-961d-0a0d6a31a2cf",
+                    "remote_addr": "127.0.0.1",
+                    "res": {
+                        "_ansible_no_log": false,
+                        "_ansible_verbose_always": true,
+                        "changed": false,
+                        "proxmox_nodes": {
+                            "changed": false,
+                            "failed": false,
+                            "proxmox_nodes": [
+                                {
+                                    "cpu": 0.00278413660830291,
+                                    "disk": 1993342976,
+                                    "id": "node/node1",
+                                    "level": "",
+                                    "maxcpu": 16,
+                                    "maxdisk": 965535989760,
+                                    "maxmem": 29189029888,
+                                    "mem": 4182425600,
+                                    "node": "node1",
+                                    "ssl_fingerprint": "57:CF:F5:8D:17:0C:33:45:00:43:99:9F:2B:4F:41:25:73:A1:B2:64:B9:3E:91:3D:50:2E:CB:85:82:CE:B8:8F",
+                                    "status": "online",
+                                    "type": "node",
+                                    "uptime": 809845
+                                },
+                                {
+                                    "cpu": 0.00233548564363237,
+                                    "disk": 2267021312,
+                                    "id": "node/node2",
+                                    "level": "",
+                                    "maxcpu": 16,
+                                    "maxdisk": 965536514048,
+                                    "maxmem": 29195284480,
+                                    "mem": 3766841344,
+                                    "node": "node2",
+                                    "ssl_fingerprint": "36:C0:14:0B:F4:F5:A7:51:B1:D1:39:C5:FF:FB:B9:21:AE:C2:A5:D0:2F:98:CD:FB:AB:55:31:F5:C3:09:20:6D",
+                                    "status": "online",
+                                    "type": "node",
+                                    "uptime": 809782
+                                },
+                                {
+                                    "cpu": 0.00206086418904994,
+                                    "disk": 2272919552,
+                                    "id": "node/node3",
+                                    "level": "",
+                                    "maxcpu": 16,
+                                    "maxdisk": 965534679040,
+                                    "maxmem": 29195239424,
+                                    "mem": 3764453376,
+                                    "node": "node3",
+                                    "ssl_fingerprint": "0D:22:1B:86:AB:CA:0F:21:69:B4:7B:1B:1D:1E:AF:45:5C:3F:E3:47:3B:71:2F:C7:62:4F:07:EB:58:AB:68:D1",
+                                    "status": "online",
+                                    "type": "node",
+                                    "uptime": 810219
+                                }
+                            ]
+                        }
+                    },
+                    "resolved_action": "ansible.builtin.debug",
+                    "start": "2025-08-20T02:47:16.592714+00:00",
+                    "task": "Print output",
+                    "task_action": "debug",
+                    "task_args": "",
+                    "task_path": "/root/codescratch/Homelab_Cluster/playbooks/node_validate.yml:15",
+                    "task_uuid": "a29441f2-522d-96f8-5a6e-000000000007",
+                    "uuid": "68661c28-6a02-48be-a341-d288af36118e"
+                }
+            ],
+            "uuid": "a29441f2-522d-96f8-5a6e-000000000004"
+        }
+    ],
+    "settings_entries": {
+        "ansible-navigator": {
+            "ansible": {
+                "config": {
+                    "help": false
+                },
+                "doc": {
+                    "help": false,
+                    "plugin": {
+                        "type": "module"
+                    }
+                },
+                "inventory": {
+                    "entries": [
+                        "/root/codescratch/Homelab_Cluster/inventory"
+                    ],
+                    "help": false
+                },
+                "playbook": {
+                    "help": false,
+                    "path": "/root/codescratch/Homelab_Cluster/playbooks/node_validate.yml"
+                }
+            },
+            "ansible-builder": {
+                "help": false,
+                "workdir": "/root/codescratch/Homelab_Cluster"
+            },
+            "ansible-runner": {
+                "job-events": false
+            },
+            "app": "run",
+            "collection-doc-cache-path": "/root/.cache/ansible-navigator/collection_doc_cache.db",
+            "color": {
+                "enable": true,
+                "osc4": true
+            },
+            "editor": {
+                "command": "vi +{line_number} {filename}",
+                "console": true
+            },
+            "enable-prompts": false,
+            "exec": {
+                "command": "/bin/bash",
+                "shell": true
+            },
+            "execution-environment": {
+                "container-engine": "podman",
+                "enabled": true,
+                "image": "ee-proxmox:latest",
+                "pull": {
+                    "policy": "never"
+                }
+            },
+            "format": "yaml",
+            "images": {
+                "details": [
+                    "everything"
+                ]
+            },
+            "logging": {
+                "append": true,
+                "file": "/root/codescratch/Homelab_Cluster/ansible-navigator.log",
+                "level": "warning"
+            },
+            "mode": "stdout",
+            "playbook-artifact": {
+                "enable": true,
+                "save-as": "{playbook_dir}/{playbook_name}-artifact-{time_stamp}.json"
+            },
+            "settings": {
+                "effective": false,
+                "sample": false,
+                "schema": "json",
+                "sources": false
+            },
+            "time-zone": "UTC"
+        }
+    },
+    "settings_sources": {
+        "ansible-navigator.ansible-builder.help": "Defaults",
+        "ansible-navigator.ansible-builder.workdir": "Defaults",
+        "ansible-navigator.ansible-lint.config": "Not set",
+        "ansible-navigator.ansible-lint.lintables": "Not set",
+        "ansible-navigator.ansible-runner.artifact-dir": "Not set",
+        "ansible-navigator.ansible-runner.job-events": "Defaults",
+        "ansible-navigator.ansible-runner.rotate-artifacts-count": "Not set",
+        "ansible-navigator.ansible-runner.timeout": "Not set",
+        "ansible-navigator.ansible.cmdline": "Not set",
+        "ansible-navigator.ansible.config.help": "Defaults",
+        "ansible-navigator.ansible.config.path": "Not set",
+        "ansible-navigator.ansible.doc.help": "Defaults",
+        "ansible-navigator.ansible.doc.plugin.name": "Not set",
+        "ansible-navigator.ansible.doc.plugin.type": "Defaults",
+        "ansible-navigator.ansible.inventory.entries": "Ansible configuration file",
+        "ansible-navigator.ansible.inventory.help": "Defaults",
+        "ansible-navigator.ansible.playbook.help": "Defaults",
+        "ansible-navigator.ansible.playbook.path": "Command line",
+        "ansible-navigator.app": "Command line",
+        "ansible-navigator.collection-doc-cache-path": "Defaults",
+        "ansible-navigator.color.enable": "Defaults",
+        "ansible-navigator.color.osc4": "Defaults",
+        "ansible-navigator.editor.command": "Defaults",
+        "ansible-navigator.editor.console": "Defaults",
+        "ansible-navigator.enable-prompts": "Defaults",
+        "ansible-navigator.exec.command": "Defaults",
+        "ansible-navigator.exec.shell": "Defaults",
+        "ansible-navigator.execution-environment.container-engine": "Automatically determined",
+        "ansible-navigator.execution-environment.container-options": "Not set",
+        "ansible-navigator.execution-environment.enabled": "Defaults",
+        "ansible-navigator.execution-environment.environment-variables.pass": "Not set",
+        "ansible-navigator.execution-environment.environment-variables.set": "Not set",
+        "ansible-navigator.execution-environment.image": "Command line",
+        "ansible-navigator.execution-environment.pull.arguments": "Not set",
+        "ansible-navigator.execution-environment.pull.policy": "Command line",
+        "ansible-navigator.execution-environment.volume-mounts": "Not set",
+        "ansible-navigator.format": "Defaults",
+        "ansible-navigator.images.details": "Defaults",
+        "ansible-navigator.inventory-columns": "Not set",
+        "ansible-navigator.logging.append": "Defaults",
+        "ansible-navigator.logging.file": "Defaults",
+        "ansible-navigator.logging.level": "Defaults",
+        "ansible-navigator.mode": "Command line",
+        "ansible-navigator.playbook-artifact.enable": "Defaults",
+        "ansible-navigator.playbook-artifact.replay": "Not set",
+        "ansible-navigator.playbook-artifact.save-as": "Defaults",
+        "ansible-navigator.settings.effective": "Defaults",
+        "ansible-navigator.settings.sample": "Defaults",
+        "ansible-navigator.settings.schema": "Defaults",
+        "ansible-navigator.settings.sources": "Defaults",
+        "ansible-navigator.time-zone": "Defaults",
+        "settings_file_path": "None",
+        "settings_file_source": "None"
+    },
+    "status": "successful",
+    "status_color": 10,
+    "stdout": [
+        "",
+        "PLAY [Proxmox API smoke test] **************************************************",
+        "",
+        "TASK [List Nodes] **************************************************************",
+        "\u001b[0;32mok: [localhost]\u001b[0m",
+        "",
+        "TASK [Print output] ************************************************************",
+        "\u001b[0;32mok: [localhost] => {\u001b[0m",
+        "\u001b[0;32m    \"proxmox_nodes\": {\u001b[0m",
+        "\u001b[0;32m        \"changed\": false,\u001b[0m",
+        "\u001b[0;32m        \"failed\": false,\u001b[0m",
+        "\u001b[0;32m        \"proxmox_nodes\": [\u001b[0m",
+        "\u001b[0;32m            {\u001b[0m",
+        "\u001b[0;32m                \"cpu\": 0.00278413660830291,\u001b[0m",
+        "\u001b[0;32m                \"disk\": 1993342976,\u001b[0m",
+        "\u001b[0;32m                \"id\": \"node/node1\",\u001b[0m",
+        "\u001b[0;32m                \"level\": \"\",\u001b[0m",
+        "\u001b[0;32m                \"maxcpu\": 16,\u001b[0m",
+        "\u001b[0;32m                \"maxdisk\": 965535989760,\u001b[0m",
+        "\u001b[0;32m                \"maxmem\": 29189029888,\u001b[0m",
+        "\u001b[0;32m                \"mem\": 4182425600,\u001b[0m",
+        "\u001b[0;32m                \"node\": \"node1\",\u001b[0m",
+        "\u001b[0;32m                \"ssl_fingerprint\": \"57:CF:F5:8D:17:0C:33:45:00:43:99:9F:2B:4F:41:25:73:A1:B2:64:B9:3E:91:3D:50:2E:CB:85:82:CE:B8:8F\",\u001b[0m",
+        "\u001b[0;32m                \"status\": \"online\",\u001b[0m",
+        "\u001b[0;32m                \"type\": \"node\",\u001b[0m",
+        "\u001b[0;32m                \"uptime\": 809845\u001b[0m",
+        "\u001b[0;32m            },\u001b[0m",
+        "\u001b[0;32m            {\u001b[0m",
+        "\u001b[0;32m                \"cpu\": 0.00233548564363237,\u001b[0m",
+        "\u001b[0;32m                \"disk\": 2267021312,\u001b[0m",
+        "\u001b[0;32m                \"id\": \"node/node2\",\u001b[0m",
+        "\u001b[0;32m                \"level\": \"\",\u001b[0m",
+        "\u001b[0;32m                \"maxcpu\": 16,\u001b[0m",
+        "\u001b[0;32m                \"maxdisk\": 965536514048,\u001b[0m",
+        "\u001b[0;32m                \"maxmem\": 29195284480,\u001b[0m",
+        "\u001b[0;32m                \"mem\": 3766841344,\u001b[0m",
+        "\u001b[0;32m                \"node\": \"node2\",\u001b[0m",
+        "\u001b[0;32m                \"ssl_fingerprint\": \"36:C0:14:0B:F4:F5:A7:51:B1:D1:39:C5:FF:FB:B9:21:AE:C2:A5:D0:2F:98:CD:FB:AB:55:31:F5:C3:09:20:6D\",\u001b[0m",
+        "\u001b[0;32m                \"status\": \"online\",\u001b[0m",
+        "\u001b[0;32m                \"type\": \"node\",\u001b[0m",
+        "\u001b[0;32m                \"uptime\": 809782\u001b[0m",
+        "\u001b[0;32m            },\u001b[0m",
+        "\u001b[0;32m            {\u001b[0m",
+        "\u001b[0;32m                \"cpu\": 0.00206086418904994,\u001b[0m",
+        "\u001b[0;32m                \"disk\": 2272919552,\u001b[0m",
+        "\u001b[0;32m                \"id\": \"node/node3\",\u001b[0m",
+        "\u001b[0;32m                \"level\": \"\",\u001b[0m",
+        "\u001b[0;32m                \"maxcpu\": 16,\u001b[0m",
+        "\u001b[0;32m                \"maxdisk\": 965534679040,\u001b[0m",
+        "\u001b[0;32m                \"maxmem\": 29195239424,\u001b[0m",
+        "\u001b[0;32m                \"mem\": 3764453376,\u001b[0m",
+        "\u001b[0;32m                \"node\": \"node3\",\u001b[0m",
+        "\u001b[0;32m                \"ssl_fingerprint\": \"0D:22:1B:86:AB:CA:0F:21:69:B4:7B:1B:1D:1E:AF:45:5C:3F:E3:47:3B:71:2F:C7:62:4F:07:EB:58:AB:68:D1\",\u001b[0m",
+        "\u001b[0;32m                \"status\": \"online\",\u001b[0m",
+        "\u001b[0;32m                \"type\": \"node\",\u001b[0m",
+        "\u001b[0;32m                \"uptime\": 810219\u001b[0m",
+        "\u001b[0;32m            }\u001b[0m",
+        "\u001b[0;32m        ]\u001b[0m",
+        "\u001b[0;32m    }\u001b[0m",
+        "\u001b[0;32m}\u001b[0m",
+        "",
+        "PLAY RECAP *********************************************************************",
+        "\u001b[0;32mlocalhost\u001b[0m                  : \u001b[0;32mok=2   \u001b[0m changed=0    unreachable=0    failed=0    skipped=0    rescued=0    ignored=0   "
+    ],
+    "version": "2.0.0"
+}
